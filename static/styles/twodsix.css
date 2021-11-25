@@ -495,11 +495,11 @@ span.bgi-armor, span.bgi-encumbrance {
 
 span.stat-name {
   position: relative;
-  left: 1.2em;
+  /*left: 1.2em;*/
   top: -1.1em;
   font-size: 1.2em;
   display: block;
-  width: 2.4em;
+  /*width: 2.4em;*/
   cursor: pointer;
 }
 
@@ -532,18 +532,18 @@ span.stat-name {
 
 .special {
   background-image: url(../assets/actor/Stat-Psi.svg);
-  height: 50px;
-  width: 41px;
+  height: 55px;
+  width: 44px;
   background-size: cover;
   position: relative;
-  left: 14em;
+  left: 13.7em;
   top: -7.9em;
 }
 
 span.special-name {
   position: relative;
   top: -1.1em;
-  right: -0.15em;
+  /*right: -0.15em;*/
   font-size: 1.2em;
 }
 
@@ -551,20 +551,20 @@ span.stat-ability {
   margin: -0.3em;
   position: relative;
   left: 1.1em;
-  top: -2.95em;
+  top: -1.2em;
 }
 
 span.stat-modifier {
   margin: -5px;
   position: relative;
   left: 1.95em;
-  top: -2.95em;
+  top: -1.2em;
 }
 
 span.stat-damage {
   position: relative;
   padding-left: 0.1em;
-  top: -1.49em;
+  top: 0.25em;
 }
 
 span.stat-damage input, span.special-damage input {
@@ -574,7 +574,7 @@ span.stat-damage input, span.special-damage input {
 
 span.special-ability {
   position: relative;
-  top: -3.1em;
+  top: -1.4em;
   left: 0.7em;
 }
 
@@ -582,13 +582,13 @@ span.special-modifier {
   margin: -5px;
   position: relative;
   /* left: 1em; */
-  top: -4.15em;
+  top: -2.4em;
 }
 
 span.special-damage {
   position: relative;
   padding-left: 0.6em;
-  top: -3.2em;
+  top: -1.4em;
 }
 
 svg:hover {
@@ -697,7 +697,7 @@ a.notes-tab.active {
 
 .items-weapons {
   display: grid;
-  grid-template-columns: 1em 14em 1.6em 1.6em 1.6em 3em 5em 5.5em;
+  grid-template-columns: 1.5em 13.5em 1.6em 1.6em 1.6em 3em 5em 5.5em;
   gap: 1px 1px;
   grid-template-areas: '. . . . .';
 }
@@ -716,21 +716,21 @@ a.notes-tab.active {
 
 .items-armor {
   display: grid;
-  grid-template-columns: 1em 14em 3.5em 3.5em 3.5em 4em 4em;
+  grid-template-columns: 1.5em 13.5em 3.5em 3.5em 3.5em 4em 4em;
   gap: 1px 1px;
   grid-template-areas: '. . . . .';
 }
 
 .items-augments {
   display: grid;
-  grid-template-columns: 1em 12em 1.6em 1.6em 10.5em 4em 3em;
+  grid-template-columns: 1.5em 11.5em 1.6em 1.6em 10.5em 4em 3em;
   gap: 1px 1px;
   grid-template-areas: '. . . . .';
 }
 
 .items-equipment {
   display: grid;
-  grid-template-columns: 1em 12em 1.6em 1.6em 13em 4.5em;
+  grid-template-columns: 1.5em 11.5em 1.6em 1.6em 13em 4.5em;
   gap: 1px 1px;
   grid-template-areas: '. . . . .';
 }
@@ -744,7 +744,7 @@ a.notes-tab.active {
 
 .items-consumable {
   display: grid;
-  grid-template-columns: 1em 15em 5em 2.5em 5.8em 4.5em;
+  grid-template-columns: 1.5em 14.5em 5em 2.5em 5.8em 4.5em;
   gap: 1px 1px;
   grid-template-areas: '. . . . .';
 }
@@ -877,7 +877,7 @@ input.item-value-edit {
 
 .skill-container {
   display: grid;
-  grid-template-columns: 1.1em 15em 3.4em 4em 3em 6.5em;
+  grid-template-columns: 1.5em 15em 3.4em 4em 3em 6.5em;
   grid-template-rows: 1fr;
   gap: 1px 1px;
 }
@@ -2323,6 +2323,7 @@ div.app.window-app.twodsix.ship.actor header a.close {
   overflow: hidden;
   position: relative;
   padding-left: 0.5em;
+  background-color: var(--form-light);
 }
 
 .editor-content p {
